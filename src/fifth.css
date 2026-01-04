@@ -1,0 +1,96 @@
+.iot-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  padding: 80px 60px;
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+}
+
+/* GREY BOX */
+.iot-left {
+  background: #faf3f3;
+  height: 400px;
+  width: 600px;
+  padding: 50px;
+  border-radius: 20px;
+}
+
+.iot-left h1 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.iot-left h1 span {
+  color: #0b5fa5;
+}
+
+.iot-left p {
+  font-size: 16px;
+  color: #475569;
+  max-width: 420px;
+}
+
+/* BLUE BOX OVERLAPPING */
+.iot-right {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 520px;
+
+  background: #15659b;
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 36px 40px;
+
+  z-index: 2;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.feature-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.feature-list li:last-child {
+  border-bottom: none;
+}
+
+.feature-list svg {
+  color: #ffffff;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.feature-list span {
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .iot-section {
+    flex-direction: column;
+  }
+
+  .iot-right {
+    position: static;
+    transform: none;
+    width: 100%;
+    margin-top: -40px;
+  }
+}
+

@@ -1,0 +1,108 @@
+/* Layout */
+
+.vertical-section {
+  padding: 80px 40px;
+  background: #f7f9fc;
+}
+
+.vertical-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.image-box img {
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+}
+
+/* Cards */
+
+.cards-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.card-item {
+  display: flex;
+  gap: 16px;
+  background: white;
+  padding: 20px 22px;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  transition: all 0.35s ease;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover effect */
+
+.card-item::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(0,123,255,0.12), transparent);
+  opacity: 0;
+  transition: 0.35s ease;
+}
+
+.card-item:hover::before {
+  opacity: 1;
+}
+
+.card-item:hover {
+  transform: translateY(-8px) scale(1.01);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Icon */
+
+.icon {
+  min-width: 46px;
+  height: 46px;
+  background: #0b5ed7;
+  color: white;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.35s ease;
+}
+
+.card-item:hover .icon {
+  transform: rotate(-8deg) scale(1.1);
+  background: #0a58ca;
+}
+
+/* Text */
+
+.content h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #0b2d5c;
+}
+
+.content p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .vertical-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .image-box {
+    order: -1;
+  }
+}

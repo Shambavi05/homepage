@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 60px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 200;
+}
+
+.logo {
+  height: 50px;
+}
+
+.nav-center ul {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+  font-weight: 600;
+  color: #362aa8;
+}
+
+.nav-center li {
+  cursor: pointer;
+}
+
+.nav-center li:hover {
+  color: #007bff;
+}
+
+.contact-btn {
+  background: rgb(1, 1, 53);
+  border: none;
+  color: white;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.contact-btn:hover {
+  opacity: 0.9;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.hamburger span {
+  height: 3px;
+  width: 25px;
+  background: #0b2b45;
+  margin: 4px 0;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 14px 24px;
+  }
+
+  .nav-center {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background: #fff;
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+  }
+
+  .nav-center.active {
+    display: flex;
+  }
+
+  .nav-center ul {
+    flex-direction: column;
+    padding: 24px;
+    gap: 20px;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .desktop-btn {
+    display: none;
+  }
+
+  .mobile-btn {
+    margin-top: 10px;
+  }
+}
+
+.dropdown {
+  position: relative;
+}
+
+.dropdown span {
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 32px;
+  left: 0;
+  background: rgb(36, 36, 88);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.12);
+  border-radius: 6px;
+  padding: 10px 0;
+  min-width: 180px;
+  z-index: 300;
+}
+
+.dropdown-menu p {
+  padding: 10px 16px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.dropdown-menu p:hover {
+  background: #f2f6fa;
+}
+
+/* Mobile dropdown fix */
+@media (max-width: 900px) {
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+    padding-left: 10px;
+  }
+}
+

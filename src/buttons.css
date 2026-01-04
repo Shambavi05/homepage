@@ -1,0 +1,14 @@
+.learn-more-btn {
+  background: #0b5ed7;
+  color: white;
+  border: none;
+  padding: 12px 26px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.learn-more-btn:hover {
+  background: #084298;
+}
